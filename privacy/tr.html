@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lunarly — Gizlilik Politikası</title>
+<meta name="description" content="Lunarly mobil uygulamasının KVKK ve GDPR uyumlu gizlilik politikası.">
+<link rel="canonical" href="https://elifkeskinn.github.io/lunarly-privacy/privacy/tr.html">
+<style>
+  :root {
+    --bg: #0F0E2E;
+    --bg-grad: linear-gradient(180deg, #0F0E2E 0%, #2D1B69 60%, #3D2C7E 100%);
+    --text: #F5F0FF;
+    --muted: #B8A9E0;
+    --accent: #E5C97D;
+    --card: rgba(255, 255, 255, 0.04);
+    --border: rgba(229, 201, 125, 0.2);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg-grad);
+    background-attachment: fixed;
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    line-height: 1.7;
+    min-height: 100vh;
+    padding: 2rem 1.5rem 4rem;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem 2.5rem;
+    backdrop-filter: blur(10px);
+  }
+  .back {
+    display: inline-block;
+    color: var(--muted);
+    text-decoration: none;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+  }
+  .back:hover { color: var(--accent); }
+  h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 2.25rem;
+    margin: 0 0 0.5rem;
+    color: var(--accent);
+  }
+  .meta { color: var(--muted); font-size: 0.9rem; margin: 0 0 2rem; }
+  h2 {
+    color: var(--accent);
+    font-size: 1.35rem;
+    margin: 2rem 0 0.75rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 0.5rem;
+  }
+  ul { padding-left: 1.5rem; }
+  li { margin-bottom: 0.5rem; }
+  strong { color: var(--accent); font-weight: 600; }
+  a { color: var(--accent); }
+  hr { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
+  .quote {
+    color: var(--muted);
+    font-style: italic;
+    text-align: center;
+    margin: 2rem 0 0;
+  }
+  @media (max-width: 600px) {
+    main { padding: 1.5rem 1.25rem; }
+    h1 { font-size: 1.75rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <a href="../index.html" class="back">← Ana sayfa</a>
+  <h1>Lunarly Gizlilik Politikası</h1>
+  <p class="meta"><strong>Yürürlük tarihi:</strong> 6 Mayıs 2026 · <strong>Versiyon:</strong> 1.0</p>
+
+  <p>Lunarly ("biz", "uygulama") gizliliğinize saygı duyar. Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa GDPR mevzuatı ile uyumlu olarak verilerinizin nasıl işlendiğini açıklar.</p>
+
+  <h2>1. Veri Sorumlusu</h2>
+  <p>Veri sorumlusu Elif Keskin'dir. İletişim: <strong><a href="mailto:elif.keskin@lunarly.cc">elif.keskin@lunarly.cc</a></strong></p>
+
+  <h2>2. Toplanan Veriler</h2>
+  <p>Lunarly, aşağıdaki kişisel verileri <strong>yalnızca cihazınızda</strong> işler:</p>
+  <ul>
+    <li>Doğum tarihi, doğum saati ve doğum yeri (astrolojik hesaplamalar için).</li>
+    <li>Günlük kayıtlarınız: metin, ses kaydı, fotoğraf, mood, etiket ve favori.</li>
+    <li>Manifestleriniz, tarot çekim geçmişiniz ve coin işlem geçmişiniz.</li>
+    <li>Uygulama ayarlarınız: tema, bildirim tercihleri, dil seçimi.</li>
+  </ul>
+
+  <h2>3. Veri Saklama</h2>
+  <ul>
+    <li>Tüm veriler <strong>cihazınızda lokal SQLite veritabanında</strong> saklanır.</li>
+    <li>Ses kayıtları ve fotoğraflar uygulama kum havuzu içinde saklanır.</li>
+    <li>App Lock için PIN kodunuz salt + SHA-256 hash şeklinde <code>flutter_secure_storage</code> üzerinde saklanır; düz metin olarak hiçbir yerde tutulmaz.</li>
+  </ul>
+
+  <h2>4. Veri Paylaşımı</h2>
+  <ul>
+    <li>Verileriniz <strong>hiçbir 3. taraf ile paylaşılmaz veya satılmaz</strong>.</li>
+    <li>AI yorum üretimi sırasında günlük metniniz, anonimleştirilmiş şekilde, Cloudflare Workers üzerinden OpenAI GPT-4o-mini API'sine yalnızca tek seferlik istek olarak iletilir; sonuç döndükten sonra cihazınıza yazılır ve sunucu tarafında saklanmaz.</li>
+    <li>Sentry üzerinden anonim çökme raporları toplanabilir; bu özelliği Ayarlar üzerinden kapatabilirsiniz.</li>
+  </ul>
+
+  <h2>5. Kullanıcı Hakları (KVKK Madde 11)</h2>
+  <p>Aşağıdaki haklara sahipsiniz:</p>
+  <ul>
+    <li><strong>Erişim:</strong> "Verilerim" ekranından kayıtlı tüm verilerinizi görebilirsiniz.</li>
+    <li><strong>Taşınabilirlik:</strong> "Verilerimi Dışa Aktar" ile JSON formatında tüm verinizi indirebilirsiniz.</li>
+    <li><strong>Silme:</strong> "Hesabımı Sil" ile tüm verinizi kalıcı olarak silebilirsiniz. İşlem geri alınamaz.</li>
+    <li><strong>Düzeltme:</strong> Profilim ekranından doğum bilgilerinizi düzenleyebilir veya günlük entry'lerinizi güncelleyebilirsiniz.</li>
+    <li><strong>İtiraz:</strong> Anonim analytics opt-in'ini her zaman kapatabilirsiniz.</li>
+  </ul>
+  <p>Bu hakları kullanmak için <a href="mailto:privacy@lunarly.cc">privacy@lunarly.cc</a> adresine yazabilirsiniz. Başvurularınıza 30 gün içinde cevap verilir.</p>
+
+  <h2>6. Çocukların Gizliliği</h2>
+  <p>Lunarly 13 yaş altı kullanıcılar için tasarlanmamıştır. 13 yaş altı bir çocuk hesabı oluşturduğu tespit edilirse veriler silinir.</p>
+
+  <h2>7. Güncellemeler</h2>
+  <p>Bu politika güncellendiğinde versiyon numarası artırılır ve uygulamayı açtığınızda yeni metni onaylamanız istenir.</p>
+
+  <h2>8. İletişim</h2>
+  <p>Sorularınız için: <strong><a href="mailto:privacy@lunarly.cc">privacy@lunarly.cc</a></strong></p>
+
+  <hr>
+  <p class="quote">Lunarly mistik bir günlük yardımcısıdır. Verileriniz size aittir. 🌙</p>
+</main>
+</body>
+</html>
